@@ -2,7 +2,7 @@
  CHANGES
 =========
 
-6.1 (unreleased)
+6.1 (2026-12-10)
 ================
 
 - Move package metadata from setup.py to pyproject.toml.
